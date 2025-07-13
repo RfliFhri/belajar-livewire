@@ -17,7 +17,7 @@
 <body>
     <div class="flex justify-center gap-10">
         @livewire('user-form-register')
-        @livewire('users-list')
+        @livewire('users-list', ['lazy' => true])
     </div>
 </body>
 
