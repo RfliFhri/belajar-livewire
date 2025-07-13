@@ -15,7 +15,10 @@
 </head>
 
 <body>
-    <livewire:users />
+    <div class="flex justify-center gap-10">
+        @livewire('user-form-register')
+        @livewire('users-list')
+    </div>
 </body>
 
 </html>
