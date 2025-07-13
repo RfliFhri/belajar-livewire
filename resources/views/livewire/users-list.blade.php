@@ -26,7 +26,7 @@
 
 
         <ul role="list" class="divide-y divide-gray-100">
-            @foreach ($users as $user)
+            @foreach ($this->users as $user)
                 <li class="flex justify-between gap-x-6 py-5">
                     <div class="flex min-w-0 gap-x-4">
                         <img class="size-12 flex-none rounded-full bg-gray-50"
@@ -45,7 +45,7 @@
             @endforeach
         </ul>
 
-        {{ $users->links() }}
+        {{ $this->users->links() }}
 
     </div>
 </div>
